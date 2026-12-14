@@ -1,7 +1,5 @@
 package uk.ac.westminster.products_api;
 
-import static org.apache.tomcat.util.net.openssl.OpenSSLStatus.getName;
-
 public abstract class Product {
     private Long id; // Must be Long (wrapper), not primitive long
     private String name;
@@ -10,13 +8,12 @@ public abstract class Product {
     public Product() {
     }
 
-
-
     public Product(Long id, String name, double price) {
         this.id = id;
         this.name = name;
         this.price = price;
     }
+
     public abstract String getSummary();
 
     public Long getId() {
@@ -42,7 +39,5 @@ public abstract class Product {
     public void setPrice(double price) {
         this.price = price;
     }
-
-
 
 }
