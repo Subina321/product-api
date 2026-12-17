@@ -24,12 +24,13 @@ public class HelloController {
     }
 
     @GetMapping("/goodbye")
-    public String goodbye() {return "Goodbye from Spring Boots!"; }
+    public String goodbye() { return "Goodbye from Spring Boot!";}
 
     @GetMapping("/status")
     public String status(){
         return "API running -" + LocalDate.now().toString();
     }
+
 
     // TODO (Activity 3): add your /goodbye endpoint here.
 
